@@ -1,5 +1,5 @@
 # customer_churn_analysis
-My Data Analytics Project  
+By Aditya Gupta  
 # Customer Churn Analysis
 
 An end-to-end analysis of subscription customer churn using **SQL (SQLite), Python, pandas, Matplotlib and Seaborn**.
